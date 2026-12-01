@@ -38,7 +38,7 @@ vim.keymap.set("n", "<leader>bx", "<cmd>bd<cr>", { silent = true, desc = "Delete
 vim.keymap.set("n", "<leader>nm", "<cmd>messages<cr>", { silent = true, desc = "Open Neovim messages" })
 
 vim.keymap.set("n", "<localleader>q", "<cmd>q<cr>", { desc = "Quit Neovim" })
-vim.keymap.set("n", "<localleader>w", "<cmd>w<cr>", { desc = "Save file" })
+vim.keymap.set("n", "<localleader>w", "<cmd>w<cr>", { desc = "Save file with format" })
 
 -- native undotree
 -- vim.keymap.set("n", "<leader>u", function()

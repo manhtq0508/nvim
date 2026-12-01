@@ -31,9 +31,11 @@ return {
     formatters = {
       csharpier_server = csharpier.formatter,
     },
-    format_on_save = {
-      timeout_ms = 5000,
-      lsp_format = "fallback",
-    },
+    format_on_save = function(bufnr)
+      if vim.g.autoformat == false or vim.b[bufnr].autoformat == false then
+        return
+      end
+      return { timeout_ms = 5000, lsp_format = "fallback" }
+    end,
   },
 }

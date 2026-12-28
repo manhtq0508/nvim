@@ -72,7 +72,8 @@ vim.opt.scrolloff = 10 -- keep 10 lines visible above/below the cursor when scro
 vim.opt.termguicolors = true -- enable true 24-bit color, needed for modern colorschemes
 -- vim.opt.colorcolumn = "80"              -- vertical guide line at column 80
 vim.opt.signcolumn = "yes" -- always reserve the sign column (LSP/git signs) to avoid text shifting
-vim.opt.cmdheight = 0 -- hide the command-line row when not in use
+-- vim.opt.cmdheight = 0 -- hide the command-line row when not in use
+vim.opt.cmdheight = 1 -- show the command-line row, but only one line tall
 vim.opt.cursorline = true -- highlight the line the cursor is on
 vim.opt.pumblend = 10 -- transparency for the popup completion menu
 vim.opt.winblend = 10 -- transparency for floating windows
@@ -82,7 +83,7 @@ vim.opt.winblend = 10 -- transparency for floating windows
 -- =============================================================
 vim.opt.list = true -- show invisible characters (tabs, trailing spaces)
 vim.opt.listchars = { tab = "» ", trail = "·", nbsp = "␣" } -- symbols used to render them
-vim.opt.fillchars:append({ eob = " " }) -- hide ~ end-of-buffer lines
+vim.opt.fillchars:append("eob: ") -- hide ~ end-of-buffer lines
 
 -- =============================================================
 -- RESPONSIVENESS / TIMING

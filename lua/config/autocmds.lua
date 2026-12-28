@@ -16,3 +16,10 @@ vim.api.nvim_create_autocmd("FileType", {
     vim.wo.foldexpr = "v:lua.vim.treesitter.foldexpr()"
   end,
 })
+
+vim.api.nvim_create_autocmd("FileType", {
+  callback = function()
+    vim.opt_local.formatoptions:remove("r") -- don't continue comments when pressing enter
+    vim.opt_local.formatoptions:remove("o") -- don't continue comments when pressing 'o' or 'O'
+  end,
+})

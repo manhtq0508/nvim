@@ -30,7 +30,7 @@ return {
         "toml",
         "diff",
         "cmake",
-        "latex",
+        -- "latex",
         "rust",
       }
 

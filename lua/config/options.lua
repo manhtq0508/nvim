@@ -67,6 +67,7 @@ vim.opt.isfname:append("@-@") -- allow "@" in filenames recognized by gf, e.g. s
 -- =============================================================
 -- CURSOR & UI CHROME
 -- =============================================================
+vim.opt.showmode = false -- don't show the current mode in the command line, since we have a statusline
 -- vim.opt.guicursor = ""                  -- force block cursor in every mode instead of terminal default
 vim.opt.scrolloff = 10 -- keep 10 lines visible above/below the cursor when scrolling
 vim.opt.termguicolors = true -- enable true 24-bit color, needed for modern colorschemes
